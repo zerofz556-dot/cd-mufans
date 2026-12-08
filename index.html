@@ -1,35 +1,65 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Website Pertamaku</title>
-    <style>
-        body {
-            background: #101827;
-            color: white;
-            font-family: Arial;
-            text-align: center;
-            padding: 50px 15px;
-        }
-        h1 {
-            color: #00ccff;
-        }
-        button {
-            background: #00aaff;
-            color: white;
-            padding: 12px 25px;
-            border: none;
-            border-radius: 8px;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MUFANS - Glory Glory Man United!</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:sans-serif}
+body{background:#120000;color:white;text-align:center}
+header{background:#DA0000;padding:30px 15px}
+header h1{font-size:30px}
+header p{letter-spacing:3px;margin-top:8px}
+.hero{padding:35px 15px}
+.hero h2{color:#ff2a2a;font-size:28px}
+.hero p{margin:12px 0;color:#ddd}
+.hearts{font-size:32px}
+.card{background:#2a0000;border:2px solid #DA0000;border-radius:20px;padding:25px;max-width:500px;margin:20px auto}
+.card h3{font-size:22px;margin-bottom:10px}
+.card p{color:#eee;line-height:1.6}
+.card b{font-size:22px;display:block;margin-top:12px}
+button{padding:12px 20px;border:0;border-radius:30px;background:#DA0000;color:white;font-weight:bold;font-size:15px;margin:8px;cursor:pointer}
+button.white{background:white;color:#DA0000}
+.chant{background:#1a1a1a;padding:20px;border-radius:15px;margin-top:15px;display:none}
+.chant p{font-size:16px;line-height:1.8}
+.count{font-size:42px;color:#ffde59;font-weight:900}
+footer{padding:20px;color:#888;font-size:12px}
+</style>
 </head>
 <body>
-    <h1>Selamat Datang!</h1>
-    <p>Ini adalah website pertamaku.</p>
-    <button onclick="alert('Website berhasil dibuat!')">
-        Klik Saya
-    </button>
+<header>
+<h1>🔴 MANCHESTER UNITED</h1>
+<p>UNITED WE STAND!</p>
+</header>
+<div class="hero">
+<h2>GLORY GLORY MAN UNITED!</h2>
+<p>Menang atau kalah, kami tetap berdiri bersamamu!</p>
+<div class="hearts">❤️🤍🖤</div>
+<p>Udah klik Glory berapa kali?</p>
+<div class="count" id="count">0</div>
+<button onclick="glory()">🔥 GLORY! +1</button>
+<button class="white" onclick="showChant()">🎵 LIHAT CHANT</button>
+<div class="chant" id="chant">
+<p>🎵 Glory Glory Man United!<br>Glory Glory Man United!<br>Glory Glory Man United!<br>As The Reds Go Marching On On On! 🎵</p>
+<p>🔴 WE NEVER GIVE UP! 🔴</p>
+</div>
+</div>
+<div class="card">
+<h3>🔥 PESAN UNTUK FANS MU</h3>
+<p>Jangan pernah menyerah! Perjalanan masih panjang. Tetap percaya, tetap dukung, dan terus kobarkan semangat!</p>
+<b>WE NEVER GIVE UP!</b>
+<p style="margin-top:15px;font-size:14px">- Dari MUFANS Indonesia -</p>
+</div>
+<div class="card">
+<h3>🏟️ KENAPA KAMI CINTA MU?</h3>
+<p>✅ Sejarah Besar<br>✅ Old Trafford<br>✅ Fans Terbaik Di Dunia<br>✅ Comeback King!</p>
+<button onclick="alert('KAMU FANS SEJATI! GGMU! 🔴')">SAYA FANS MU SEJATI ❤️</button>
+</div>
+<footer>© 2026 MUFANS Indonesia | Glory Glory Man United | zerofz556-dot</footer>
+<script>
+let c=0;
+function glory(){c++;document.getElementById('count').textContent=c; if(c==10)alert('10x GLORY! Kamu Fans Sejati! 🔴');}
+function showChant(){let e=document.getElementById('chant'); e.style.display=e.style.display=='block'?'none':'block';}
+</script>
 </body>
 </html>
